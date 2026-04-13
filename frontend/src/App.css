@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.refresh {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  background: #22c55e;
+  border: none;
+  cursor: pointer;
+  color: black;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #334155;
+}
+
+.running {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.pending {
+  color: #facc15;
+  font-weight: bold;
+}
+
+.failed {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+.delete {
+  background: #ef4444;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: white;
+  border-radius: 5px;
+}
+.filter {
+  padding: 10px;
+  margin-bottom: 20px;
+  width: 250px;
+  border-radius: 5px;
+  border: none;
+}
